@@ -1,0 +1,14 @@
+﻿{
+  "Name": " Font",
+  "Type": "Element",
+  "TaxonomyType": "Container",
+  "Id": "5Kep__jmbU-dvk8Xj5XWBg",
+  "Reference": "kdhYaaIXoUaruc4Q5edx8g/5Kep__jmbU-dvk8Xj5XWBg",
+  "ParentRef": "kdhYaaIXoUaruc4Q5edx8g/VWfyz4pZaU6nlgv0afX3LA",
+  "Created": "2025-04-25T08:53:23.354002Z",
+  "Updated": "2025-04-25T08:53:23.354002Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.2.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

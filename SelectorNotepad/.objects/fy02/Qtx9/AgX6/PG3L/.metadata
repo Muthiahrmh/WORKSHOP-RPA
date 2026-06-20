@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Type Into - New Font Size",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "PG3Lc2FM6Ui6FeU8gT9RiQ",
+  "Reference": "kdhYaaIXoUaruc4Q5edx8g/PG3Lc2FM6Ui6FeU8gT9RiQ",
+  "ParentRef": "kdhYaaIXoUaruc4Q5edx8g/AgX6vPU7AkCBcOnpv4SGQQ",
+  "Created": "2025-03-21T05:24:05.9735747Z",
+  "Updated": "2025-03-21T05:24:05.9735747Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.2.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

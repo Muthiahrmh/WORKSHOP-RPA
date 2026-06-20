@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Keyboard Shortcuts- Select all text",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "xjgRP_o7u0eBYpV0ebagwg",
+  "Reference": "kdhYaaIXoUaruc4Q5edx8g/xjgRP_o7u0eBYpV0ebagwg",
+  "ParentRef": "kdhYaaIXoUaruc4Q5edx8g/AgX6vPU7AkCBcOnpv4SGQQ",
+  "Created": "2025-03-21T04:42:06.5793781Z",
+  "Updated": "2025-03-21T04:42:06.5793781Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.2.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

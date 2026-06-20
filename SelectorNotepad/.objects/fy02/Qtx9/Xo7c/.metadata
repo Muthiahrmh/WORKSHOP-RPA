@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Open Application - Open Notepad",
+  "Type": "Screen",
+  "Id": "Xo7cS1Ifw0mklRkr63-h9A",
+  "Reference": "kdhYaaIXoUaruc4Q5edx8g/Xo7cS1Ifw0mklRkr63-h9A",
+  "ParentRef": "kdhYaaIXoUaruc4Q5edx8g/Qtx9ssdAs0ySSHFCbcLhtA",
+  "Created": "2025-03-21T03:43:03.2270168Z",
+  "Updated": "2025-03-21T03:43:03.2270168Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.2.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

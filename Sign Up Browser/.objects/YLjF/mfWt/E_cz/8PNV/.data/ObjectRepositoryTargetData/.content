@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="fXCrdI-w4UGqLUF4h0beRA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="elearning.pnl.ac.id" CVScreenId="d092c60a-90da-47e5-8d62-3b6eae5eebfb" CvElementArea="1171, 759, 575, 68" CvTextArea="1425, 780, 64, 28" CvTextArgument="Login" CvType="Button" DesignTimeRectangle="1174, 762, 569, 62" DesignTimeScaleFactor="1.5" ElementType="Button" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' type='submit' class='btn mt-4 btn-block btn-primary p-2' aaname='Login' check:innerText='Login' /&gt;" Guid="1b32b593-0029-49c9-8e93-449d0b3ed3a1" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Login E-Learning' /&gt;" SearchSteps="FuzzySelector, CV" Version="V5" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="ca0ce7579f953a238da442eef3229352.png" xmlns="">0d4QWkrFqUUO5tobJoUYJzA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

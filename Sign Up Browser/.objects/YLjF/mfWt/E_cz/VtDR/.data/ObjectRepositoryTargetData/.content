@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="trV9O9tYTUu9Dq_8D-JqhA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="elearning.pnl.ac.id" CVScreenId="867e5b38-51a7-4806-9503-80ceb931fabc" CvElementArea="1172, 409, 571, 61" CvType="InputBox" DesignTimeRectangle="1174, 411, 569, 57" DesignTimeScaleFactor="1.5" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='' class='form-control' placeholder='Masukkan NIDN/NIM' aaname='Invalid input' /&gt;" Guid="3ce3a927-bee4-4f8e-ad1f-382cede97ddc" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Login E-Learning' /&gt;" SearchSteps="FuzzySelector, CV" Version="V5" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="867e5b38-51a7-4806-9503-80ceb931fabc" CvTextArea="1172, 368, 115, 28" CvTextArgument="NIDN/NIM" CvType="Text" DesignTimeRectangle="1174, 363, 113, 36" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='text-white' aaname='NIDN/NIM' check:innerText='NIDN/NIM' /&gt;" Guid="576008aa-869d-4583-aa75-8571725877c7" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="4b946affe85dc372df4b4d98cd2a4491.png" xmlns="">0RSoHC_JD3U-V7ruercz2Sg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="DvRaglyg30-iygngKkyYnw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="bc555f73-c4c8-4d56-ac0f-b9880aa706af" CvElementArea="23, 15, 31, 31" CvType="Icon" DesignTimeRectangle="17, 14, 45, 36" DesignTimeScaleFactor="1.5" ElementType="Button" FullSelectorArgument="&lt;uia automationid='Button' cls='Button' name='Back' /&gt;" FuzzySelectorArgument="&lt;uia automationid='Button' cls='Button' name='Back' role='button' check:fulltext='Back' /&gt;" Guid="2e623dab-b7f2-40b7-ab29-fef1292d7365" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAADEAAAAoCAYAAABXRRJPAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAFMSURBVFhH7dZNSwJhEMDxvkgHYaEg6NBBEDp0iD5AYCRKp0CKTkFB6GJRECGKdC46FB0K6Y3evKTfw77A3hYSFhImZmGhw0DhMxOzMcLvNIv4X3weZmw840HaWYQWFqGFRWhhEVpYhBYW8ZPF/DLc3T+QM05iEYXSCnwMBrC7f0DOOYlElNc3IIoi2NzaJufc2CPwzYdhCKvlNXIugTWi3mjGAXgWqLkUtoiT0zMIggDm5hfIuSTniIw3AY9Pz9Dvv0M2N0s+I805AgPw89btwdV1eyQVv0Z+9285R+CP/xwO4fziEpqt45G4XgLOEZNT0/Dy2on/TjPZHPmMNJaDjeeifXOb3oP9XXJDpfaKTRwe1eN1Y6lQJOcS2CPQTtWP1w5cP6g5N5EIlOxPfm2PnHMSi0CpX8X/kkVoYRFaWIQWFqGFRWjxDyI8+AKbE/9yo/+qXwAAAABJRU5ErkJggg==" ScopeSelectorArgument="&lt;wnd app='notepad.exe' appid='Microsoft.WindowsNotepad_8wekyb3d8bbwe!App' title='Untitled - Notepad' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V5" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="421772d54c259b70fdf5866f0fd64b80.png" xmlns="">03p7TaxAqQ0K5lkrmI5aFlw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="fBENvfLVc0mi0cQgbtq_qA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-11, -11, 1942, 1030" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAGRSURBVFhH7ZY9TgMxEIU5RU4AJ+AGFNSEHqgpoEoHEtRsD6KFgo4OJA6wB0BJSRoqWiSq+A8/Z70aD4MWOfKCSJ70JG/ssT+P/7I22x6433T/AMP15Lt3APtcO7W32X4XB1CHW8Eo6/trB5n6sc1EcQAMZjFg862vTpP6ogC6OgozhlCW2hQBQMoxc8jcVk7fXIQyMhGXI7pXAPz2I4DQgd8wCOTHRrIa7TjzdPclzdlLYN9emzBP7UGkNtE4UlTq/CCpN/VDsgm5RQAqzExqE43ZU4Ws0XqfTZ526uIAXf7fAGEz+3jsI3r9UhcFMNNx8+v8DqBx0UUB6GnCI0TjolcAfxTg470J+z4wmgMocuVmAySBviy1icb7TqVGw7YuGwBpp6KdcsdXL4qe92wApJHKvozFV5HP3k4nSX02wGx3wzkSDKGzcKNVx2FgdMjFn9x8AG++ubpkhAEWAoDxtvNMSAr/dIQlWhgAxqZCyjHD5HhiSfxmRaakOFhfnswb+zh9ti+26QQo7RXAsgMM3CfvCLjoHZVuygAAAABJRU5ErkJggg==" Selector="&lt;html app='chrome.exe' title='UiPath automation platform: drive AI transformation with agentic automation | UiPath' /&gt;" Url="https://www.uipath.com/" Version="V2">
+      <imageRef attrName="InformativeScreenshot" originalValue="8a2ebf195d534a6e9f4a34278d5a2f5c.jpg" xmlns="">0z4CEnprHKkWT0xluNIfkFw</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "- Opens www.uipath.com",
+  "Type": "Screen",
+  "Id": "nDnJi_loWkeh2jHkJO8OrA",
+  "Reference": "o7moJ0p-JEKZdBoVszvNJg/nDnJi_loWkeh2jHkJO8OrA",
+  "ParentRef": "o7moJ0p-JEKZdBoVszvNJg/PSwX2NItHkmyGnOZdEZndQ",
+  "Created": "2025-05-09T07:30:44.3571765Z",
+  "Updated": "2025-05-09T07:30:44.3571765Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.2.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

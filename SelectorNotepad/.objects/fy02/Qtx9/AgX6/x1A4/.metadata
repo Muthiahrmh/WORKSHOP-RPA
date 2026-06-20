@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Click Minimize - Simulate Click",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "x1A4kc5BCkunHMG7Zd-L0w",
+  "Reference": "kdhYaaIXoUaruc4Q5edx8g/x1A4kc5BCkunHMG7Zd-L0w",
+  "ParentRef": "kdhYaaIXoUaruc4Q5edx8g/AgX6vPU7AkCBcOnpv4SGQQ",
+  "Created": "2025-03-21T04:13:37.1845857Z",
+  "Updated": "2025-03-21T04:13:37.1845857Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.2.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

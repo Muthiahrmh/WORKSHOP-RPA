@@ -1,0 +1,14 @@
+﻿{
+  "Name": "DekstopWindowXamlSource(1)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "7pAVjpoOIkm3HocvQoHj6w",
+  "Reference": "kdhYaaIXoUaruc4Q5edx8g/7pAVjpoOIkm3HocvQoHj6w",
+  "ParentRef": "kdhYaaIXoUaruc4Q5edx8g/VWfyz4pZaU6nlgv0afX3LA",
+  "Created": "2025-04-25T08:49:12.9894513Z",
+  "Updated": "2025-04-25T08:49:12.9894513Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.2.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

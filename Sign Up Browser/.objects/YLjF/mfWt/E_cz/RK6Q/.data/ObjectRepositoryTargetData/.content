@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="NE8z5AiiskS1RGda9278zQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="elearning.pnl.ac.id" CVScreenId="d092c60a-90da-47e5-8d62-3b6eae5eebfb" CvElementArea="1171, 538, 572, 61" CvType="InputBox" DesignTimeRectangle="1174, 540, 569, 57" DesignTimeScaleFactor="1.5" ElementType="InputBoxPassword" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='password' class='form-control' placeholder='Masukkan Password' aaname='Invalid input' /&gt;" Guid="e0b4daef-6285-4130-a08d-cbbeccb88a36" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Login E-Learning' /&gt;" SearchSteps="FuzzySelector, CV" Version="V5" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="d092c60a-90da-47e5-8d62-3b6eae5eebfb" CvTextArea="1172, 497, 106, 24" CvTextArgument="Password" CvType="Text" DesignTimeRectangle="1174, 492, 104, 36" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Password' tag='LABEL' type='' class='text-white' check:innerText='Password' /&gt;" Guid="e8e718b6-7cd3-42a6-a72c-149da4021cd6" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="9187d89b322153e113ec6f2ff43831c0.png" xmlns="">0XwIryu7VZ0qDLxbYeuuj5w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Agency FB",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "kQh6aX5PoE-ur_dkXM3kFA",
+  "Reference": "kdhYaaIXoUaruc4Q5edx8g/kQh6aX5PoE-ur_dkXM3kFA",
+  "ParentRef": "kdhYaaIXoUaruc4Q5edx8g/VWfyz4pZaU6nlgv0afX3LA",
+  "Created": "2025-04-25T08:40:12.8203043Z",
+  "Updated": "2025-04-25T08:40:12.8203043Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.2.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

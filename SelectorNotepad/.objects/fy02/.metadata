@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Open Application - Open Notepad",
+  "Type": "App",
+  "Id": "fy02RlR8UUammEAXVrxTig",
+  "Reference": "kdhYaaIXoUaruc4Q5edx8g/fy02RlR8UUammEAXVrxTig",
+  "Created": "2025-03-21T03:43:03.1314663Z",
+  "Updated": "2025-03-21T03:43:03.1314663Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.2.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

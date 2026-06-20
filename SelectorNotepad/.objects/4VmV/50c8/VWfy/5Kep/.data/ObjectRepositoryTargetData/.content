@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="XJJ0vdLAb0W3mnsZer3eKw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="e856c82e-3c95-4573-90cc-e4c83d980483" CvTextArea="106, 420, 43, 19" CvTextArgument="Font" CvType="Text" DesignTimeRectangle="33, 378, 668, 102" DesignTimeScaleFactor="1.5" ElementType="Container" FullSelectorArgument="&lt;uia automationid='InternalExpander' cls='Microsoft.UI.Xaml.Controls.Expander' name='Font' /&gt;" FuzzySelectorArgument="&lt;uia automationid='InternalExpander' cls='Microsoft.UI.Xaml.Controls.Expander' name='Font' role='group' check:fulltext='&amp;#x9;Font' /&gt;" Guid="e2652290-d395-49f7-be7b-353b4d957ca1" ScopeSelectorArgument="&lt;wnd app='notepad.exe' appid='Microsoft.WindowsNotepad_8wekyb3d8bbwe!App' title='*Automation Make Life Easier - Notepad' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V5" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1fd12780449c22137bbef82e0400e811.png" xmlns="">0VpnjuDJJPEOy7kf_PjvglQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

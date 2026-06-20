@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="SOdQevfF2E2h1I3IoDTCxA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="db092d15-2adc-4921-92c9-d4385110c3bd" CvTextArea="106, 354, 43, 19" CvType="AnyWordGroup" DesignTimeRectangle="33, 311, 668, 102" DesignTimeScaleFactor="1.5" ElementType="Container" FuzzySelectorArgument="&lt;uia automationid='InternalExpander' cls='Microsoft.UI.Xaml.Controls.Expander' role='group' /&gt;" Guid="8000d240-d49a-4029-b509-c28bf956c6f9" ScopeSelectorArgument="&lt;wnd app='notepad.exe' appid='Microsoft.WindowsNotepad_8wekyb3d8bbwe!App' title='*Welcome to the new world of automat - Notepad' /&gt;" SearchSteps="FuzzySelector, CV" Version="V5" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="7f1e3365f3c28730897af30093ba34e9.png" xmlns="">0qqrdxM-iJEOkys7-LpPBNg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

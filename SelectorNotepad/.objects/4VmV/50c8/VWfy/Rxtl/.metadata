@@ -1,0 +1,13 @@
+﻿{
+  "Name": "DekstopWindowXamlSource",
+  "Type": "Element",
+  "Id": "RxtlkYolzkinhpsRP9lSfQ",
+  "Reference": "kdhYaaIXoUaruc4Q5edx8g/RxtlkYolzkinhpsRP9lSfQ",
+  "ParentRef": "kdhYaaIXoUaruc4Q5edx8g/VWfyz4pZaU6nlgv0afX3LA",
+  "Created": "2025-04-25T08:38:28.4581257Z",
+  "Updated": "2025-04-25T08:38:28.4581257Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.2.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

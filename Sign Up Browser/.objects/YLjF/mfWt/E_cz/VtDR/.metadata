@@ -1,0 +1,14 @@
+﻿{
+  "Name": "NIDNNIM",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "VtDR2tQDgEmYh_VHRJTpgQ",
+  "Reference": "o7moJ0p-JEKZdBoVszvNJg/VtDR2tQDgEmYh_VHRJTpgQ",
+  "ParentRef": "o7moJ0p-JEKZdBoVszvNJg/E_czdQoveUyWYKhgoZdcaQ",
+  "Created": "2025-05-09T07:34:02.5227222Z",
+  "Updated": "2025-05-09T07:34:02.5227222Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.2.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
